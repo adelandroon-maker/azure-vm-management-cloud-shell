@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/f2588f14-f916-44ca-bed7-fc33f4e7b6fe
+
 # Azure VM Management using Cloud Shell
 
 ## Overview
